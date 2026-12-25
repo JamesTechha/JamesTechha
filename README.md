@@ -72,9 +72,18 @@ class Developer:
   <img width="75%" src="https://streak-stats.demolab.com/?user=JamesTechha&amp;background=0B1020&amp;border=25324A&amp;stroke=25324A&amp;ring=00E5FF&amp;fire=FF4D8D&amp;currStreakLabel=8B5CF6&amp;sideLabels=8B9BB4&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=64748B" alt="Contribution streak for JamesTechha" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JamesTechha&amp;bg_color=0B1020&amp;color=D7E1F0&amp;line=00E5FF&amp;point=FF4D8D&amp;area=true&amp;area_color=7C3AED&amp;hide_border=false&amp;custom_title=CONTRIBUTION%20ACTIVITY" alt="Contribution activity graph for JamesTechha" />
-</p>
+<table>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/JamesTechha">
+        <img width="140" src="https://github.com/JamesTechha.png" alt="Photo de profil GitHub de JamesTechha" />
+      </a>
+    </td>
+    <td width="80%" valign="middle">
+      <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JamesTechha&amp;bg_color=0B1020&amp;color=D7E1F0&amp;line=00E5FF&amp;point=FF4D8D&amp;area=true&amp;area_color=7C3AED&amp;hide_border=false&amp;custom_title=CONTRIBUTION%20ACTIVITY" alt="Contribution activity graph for JamesTechha" />
+    </td>
+  </tr>
+</table>
 
 ---
 
