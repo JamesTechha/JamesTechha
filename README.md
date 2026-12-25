@@ -73,7 +73,7 @@ class Developer:
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JamesTechha&amp;bg_color=0B1020&amp;color=D7E1F0&amp;line=00E5FF&amp;point=FF4D8D&amp;area=true&amp;area_color=7C3AED&amp;hide_border=false&amp;custom_title=CONTRIBUTION%20ACTIVITY" alt="Contribution activity graph for JamesTechha" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JamesTechha&amp;bg_color=0B1020&amp;color=D7E1F0&amp;line=00E5FF&amp;point=FF4D8D&amp;area=true&amp;area_color=7C3AED&amp;hide_border=false&amp;custom_title=CONTRIBUTION%20ACTIVITY" alt="Contribution activity graph for JamesTechha" />
 </p>
 
 ---
