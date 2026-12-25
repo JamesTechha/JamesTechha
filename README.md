@@ -1,6 +1,4 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;color=0:00E5FF,50:7C3AED,100:FF4D8D&amp;height=190&amp;section=header&amp;text=JamesTechha&amp;fontSize=58&amp;fontColor=FFFFFF&amp;animation=twinkling&amp;fontAlignY=38&amp;desc=FULL-STACK%20DEVELOPER%20%7C%20PYTHON%20%26%20PHP&amp;descSize=15&amp;descAlignY=60" alt="JamesTechha — Full-Stack Developer, Python and PHP" />
-</p>
+![JamesTechha - Full-Stack Developer: Python and PHP](https://capsule-render.vercel.app/api?type=venom&color=0:00E5FF,50:7C3AED,100:FF4D8D&height=190&section=header&text=JamesTechha&fontSize=58&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20PYTHON%20%26%20PHP&descSize=15&descAlignY=60)
 
 <p align="center">
   <img src="https://img.shields.io/badge/FULL--STACK-DEVELOPER-0B1020?style=for-the-badge&amp;logo=codefactor&amp;logoColor=00E5FF" alt="Full-Stack Developer" />
