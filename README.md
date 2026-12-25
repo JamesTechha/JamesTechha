@@ -56,18 +56,13 @@ class Developer:
 
 ---
 
-<h2><img src="https://api.iconify.design/fa6-solid/chart-line.svg?color=%2339FF88" width="22" alt="" /> GITHUB ANALYTICS</h2>
+## GITHUB ANALYTICS
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=JamesTechha&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;bg_color=0B1020&amp;title_color=00E5FF&amp;text_color=D7E1F0&amp;icon_color=8B5CF6&amp;border_color=25324A" alt="GitHub statistics for JamesTechha" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JamesTechha&amp;layout=donut&amp;langs_count=7&amp;bg_color=0B1020&amp;title_color=00E5FF&amp;text_color=D7E1F0&amp;border_color=25324A" alt="Most used programming languages for JamesTechha" />
-</p>
+![GitHub statistics for JamesTechha](https://github-stats-extended.vercel.app/api?username=JamesTechha&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=0B1020&title_color=00E5FF&text_color=D7E1F0&icon_color=8B5CF6&border_color=25324A) ![Most used languages for JamesTechha](https://github-stats-extended.vercel.app/api/top-langs/?username=JamesTechha&layout=donut&langs_count=7&bg_color=0B1020&title_color=00E5FF&text_color=D7E1F0&border_color=25324A)
 
-<h3 align="center">LANGUAGE DISTRIBUTION</h3>
+### LANGUAGE DISTRIBUTION
 
-<p align="center">
-  <img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JamesTechha&amp;layout=normal&amp;langs_count=10&amp;bg_color=0B1020&amp;title_color=00E5FF&amp;text_color=D7E1F0&amp;border_color=25324A" alt="Programming language distribution for JamesTechha" />
-</p>
+![Programming language distribution for JamesTechha](https://github-stats-extended.vercel.app/api/top-langs/?username=JamesTechha&layout=normal&langs_count=10&bg_color=0B1020&title_color=00E5FF&text_color=D7E1F0&border_color=25324A)
 
 ---
 
