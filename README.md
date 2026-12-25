@@ -1,4 +1,4 @@
-![JamesTechha - Full-Stack Developer: Python and PHP](https://capsule-render.vercel.app/api?type=venom&color=0:00E5FF,50:7C3AED,100:FF4D8D&height=190&section=header&text=JamesTechha&fontSize=58&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20PYTHON%20%26%20PHP&descSize=15&descAlignY=60)
+![JamesTechha - Full-Stack Developer: Python and PHP](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=3500&pause=1000&color=00E5FF&background=0B1020&center=true&vCenter=true&width=1000&height=190&lines=JamesTechha;FULL-STACK+DEVELOPER;PYTHON+%26+PHP)
 
 <p align="center">
   <img src="https://img.shields.io/badge/FULL--STACK-DEVELOPER-0B1020?style=for-the-badge&amp;logo=codefactor&amp;logoColor=00E5FF" alt="Full-Stack Developer" />
@@ -93,9 +93,7 @@ class Developer:
   </a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0B1020&amp;height=3&amp;section=footer" alt="" />
-</p>
+---
 
 <p align="center">
   <code>ENGINEERING / DEVELOPMENT / CONTINUOUS IMPROVEMENT</code>
