@@ -54,34 +54,15 @@ class Developer:
 
 ---
 
-## GITHUB ANALYTICS
+<h2><img src="https://api.iconify.design/fa6-solid/chart-line.svg?color=%2300E5FF" width="22" alt="" /> GITHUB ACTIVITY</h2>
 
-![GitHub statistics for JamesTechha](https://github-stats-extended.vercel.app/api?username=JamesTechha&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=0B1020&title_color=00E5FF&text_color=D7E1F0&icon_color=8B5CF6&border_color=25324A) ![Most used languages for JamesTechha](https://github-stats-extended.vercel.app/api/top-langs/?username=JamesTechha&layout=donut&langs_count=7&bg_color=0B1020&title_color=00E5FF&text_color=D7E1F0&border_color=25324A)
-
-### LANGUAGE DISTRIBUTION
-
-![Programming language distribution for JamesTechha](https://github-stats-extended.vercel.app/api/top-langs/?username=JamesTechha&layout=normal&langs_count=10&bg_color=0B1020&title_color=00E5FF&text_color=D7E1F0&border_color=25324A)
-
----
-
-<h2><img src="https://api.iconify.design/fa6-solid/fire.svg?color=%23FF4D8D" width="22" alt="" /> CONTRIBUTION ACTIVITY</h2>
+<p>GitHub's native contribution calendar and recent activity feed are displayed on my profile below this README. Visit the repositories tab to explore my projects and GitHub's language breakdown for each repository.</p>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com/?user=JamesTechha&amp;background=0B1020&amp;border=25324A&amp;stroke=25324A&amp;ring=00E5FF&amp;fire=FF4D8D&amp;currStreakLabel=8B5CF6&amp;sideLabels=8B9BB4&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=64748B" alt="Contribution streak for JamesTechha" />
+  <a href="https://github.com/JamesTechha">View my profile and contribution activity</a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/JamesTechha?tab=repositories">Browse repositories and languages</a>
 </p>
-
-<table>
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/JamesTechha">
-        <img width="140" src="https://github.com/JamesTechha.png" alt="Photo de profil GitHub de JamesTechha" />
-      </a>
-    </td>
-    <td width="80%" valign="middle">
-      <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JamesTechha&amp;bg_color=0B1020&amp;color=D7E1F0&amp;line=00E5FF&amp;point=FF4D8D&amp;area=true&amp;area_color=7C3AED&amp;hide_border=false&amp;custom_title=CONTRIBUTION%20ACTIVITY" alt="Contribution activity graph for JamesTechha" />
-    </td>
-  </tr>
-</table>
 
 ---
 
